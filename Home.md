@@ -1,0 +1,2 @@
+# Welcome
+Welcome to ADDP. This is a repo with the goal of explaining varius Algorithms, Data Structures, and Design Patterns in a simple and easy to understand way, with code written in C# to show working examples. These examples will be bare bones to focus purely on what is needed to make something work, although in some cases, more can be written to better show its uses.
